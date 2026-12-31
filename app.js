@@ -8,20 +8,31 @@ function dark() {
     body.style.backgroundColor = "black";
     heading.style.color = "white";
 
-    for (var i = 0; i < parents.length; i++) {
-        parents[i].style.backgroundColor = "#101B32";
-        parents[i].style.border = "3px solid #3B82F6";
-        parents[i].style.color = "#3B82F6";
+   for (var i = 0; i < parents.length; i++) {
 
-        var wrapper = parents[i].children[4];
-        if (wrapper) {
-            var innerItems = wrapper.children;
-            for (var j = 0; j < innerItems.length; j++) {
-                innerItems[j].style.backgroundColor = "#18233C";
-                innerItems[j].style.color = "white";
-            }
+    parents[i].style.backgroundColor = "#101B32";
+    parents[i].style.border = "3px solid #3B82F6";
+    parents[i].style.color = "#3B82F6";
+
+    var wrapper = parents[i].children[4];
+    var pro = parents[i].children[1];
+
+    if (wrapper) {
+
+        var innerItems = wrapper.children;
+
+        for (var j = 0; j < innerItems.length; j++) {
+
+            innerItems[j].style.backgroundColor = "#18233C";
+            innerItems[j].style.color = "white";
+
         }
     }
+
+    if (pro) {
+        pro.style.border = "4px solid #196CFA";
+    }
+}
 
     heading.textContent = "Night Mode";
     localStorage.setItem("Mode", "Dark");
