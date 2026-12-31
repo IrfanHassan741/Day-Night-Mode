@@ -2,6 +2,7 @@ var heading=document.querySelector("#heading")
 var ligthbtn=document.querySelector("#light")
 var darkbtn=document.querySelector("#dark")
 var body=document.querySelector("#body")
+var parents =document.querySelectorAll(".card")
 
 function dark() {
 
@@ -14,6 +15,12 @@ function dark() {
     // darkbtn.style.color="black"
     //  ligthbtn.style.backgroundColor="royalblue"
     // ligthbtn.style.color="blck"
+    
+    for (var i = 0; i < parents.length; i++) {
+        parents[i].style.backgroundColor = "#101B32"
+        parents[i].style.border = "3px solid #3B82F6"
+        parents[i].style.color = "#3B82F6"
+    }
     heading.innerHTML="Night Mode"
     localStorage.setItem("Mode","Dark")
 }
@@ -24,6 +31,12 @@ function light() {
     // ligthbtn.style.color="black"
     // darkbtn.style.backgroundColor="royalblue"
     // darkbtn.style.color="black"
+  for (var i = 0; i < parents.length; i++) {
+        parents[i].style.backgroundColor = "white"
+        parents[i].style.border = "none"
+        parents[i].style.color = "black"
+    }
+
     heading.innerHTML="Day Mode"
      localStorage.setItem("Mode","Light")
 }
